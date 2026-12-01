@@ -1,0 +1,264 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #050817;
+    color: white;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 6%;
+    background: #0b1230;
+    border-bottom: 1px solid #3155a5;
+}
+
+nav h2 {
+    color: #48baff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #48baff;
+}
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 65px 20px;
+    background: radial-gradient(circle, #192b64, #080b1b 75%);
+}
+
+.profile img {
+    width: 230px;
+    height: 230px;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 50%;
+    border: 5px solid #36baff;
+    box-shadow: 0 0 30px #168bff;
+}
+
+.intro h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.intro h2 {
+    color: #42baff;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    margin-bottom: 28px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    color: white;
+    text-decoration: none;
+    background: linear-gradient(90deg, #087cff, #873cff);
+    border-radius: 30px;
+    margin-top: 15px;
+}
+
+.ai-avatar {
+    padding: 25px;
+    background: #111d42;
+    border: 1px solid #477dff;
+    border-radius: 20px;
+    box-shadow: 0 0 25px #183d9a;
+}
+
+.robot {
+    font-size: 75px;
+    margin-bottom: 10px;
+}
+
+section {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 35px 20px;
+    background: #111a35;
+    border: 1px solid #304a8c;
+    border-radius: 18px;
+}
+
+section h2 {
+    color: #48baff;
+    margin-bottom: 20px;
+}
+
+section p {
+    line-height: 1.8;
+    color: #c9d5f0;
+}
+
+footer {
+    padding: 25px;
+    background: #0b1230;
+    color: #aab8dc;
+}
+
+@media (max-width: 650px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .intro h1 {
+        font-size: 28px;
+    }
+}
+
+/* AI Chatbot Design */
+
+.chatbot {
+    max-width: 500px;
+    margin: 40px auto;
+    background: #111d3d;
+    border: 1px solid #398cff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 0 25px #153c83;
+}
+
+.chat-header {
+    background: #12336c;
+    padding: 20px;
+    font-weight: bold;
+    text-align: left;
+}
+
+.chat-header span {
+    display: block;
+    color: #65d99a;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.chat-messages {
+    padding: 20px;
+    min-height: 180px;
+    max-height: 300px;
+    overflow-y: auto;
+    text-align: left;
+}
+
+.bot-message {
+    background: #20345f;
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.user-message {
+    background: #1556a1;
+    padding: 12px;
+    border-radius: 12px;
+    margin: 12px 0;
+    text-align: right;
+}
+
+.chat-input {
+    display: flex;
+    padding: 12px;
+    gap: 8px;
+}
+
+.chat-input input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px 16px;
+    border-radius: 12px;
+    border: 1px solid rgba(130, 150, 255, 0.25);
+    background: #111827;
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.chat-input input::placeholder {
+    color: #94a3b8;
+}
+
+.chat-input input:focus {
+    border-color: #087cff;
+    box-shadow: 0 0 12px rgba(8, 124, 255, 0.25);
+    background: #151e30;
+
+}
+
+.chat-input button {
+    padding: 12px 18px;
+    background: linear-gradient(135deg, #087cff, #6c4dff);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(8, 124, 255, 0.25);
+}
+
+.chat-input button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(8, 124, 255, 0.4);
+    filter: brightness(1.1);
+}
+
+.chat-input button:active {
+    transform: scale(0.96);
+}
+
+/* AI Typing Animation */
+.typing-dots::after {
+    content: "";
+    display: inline-block;
+    animation: typingDots 1.5s infinite;
+}
+
+@keyframes typingDots {
+    0% {
+        content: "";
+    }
+
+    25% {
+        content: ".";
+    }
+
+    50% {
+        content: "..";
+    }
+
+    75% {
+        content: "...";
+    }
+
+    100% {
+        content: "";
+    }
+}
